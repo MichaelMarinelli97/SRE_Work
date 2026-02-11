@@ -1,0 +1,3 @@
+Error Count: 2
+INFO Count: 2
+Warning Count: 1
